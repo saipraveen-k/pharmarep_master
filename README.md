@@ -1,5 +1,7 @@
 # PharmaRep Master 💊 — Agentic AI for Rapid Drug Repurposing
 
+![Demo](docs/demo.gif)
+
 **Transform pharmaceutical R&D: Reduce drug repurposing research from 90 days to <7 days using Agentic AI.**
 
 ---
@@ -446,4 +448,3 @@ Built for **EY Techathon** by a student team passionate about accelerating pharm
 **Ready to revolutionize drug discovery? Let's go! 🚀**
 
 ---
-
