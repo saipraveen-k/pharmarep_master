@@ -50,8 +50,8 @@ An **Agentic AI system** that:
 
 ```bash
 # 1. Clone repository
-git clone <your-repo-url>
-cd pharmarep-master
+git clone https://github.com/saipraveen-k/pharmarep_master.git
+cd pharmarep_master
 
 # 2. Create virtual environment
 python -m venv venv
