@@ -42,7 +42,7 @@ An **Agentic AI system** that:
 ## 🚀 Quick Start (5 Minutes)
 
 ### Prerequisites
-- Python 3.9+
+- Python 3.11+
 - OpenAI API key (GPT-4 access)
 - ~2GB disk space
 
