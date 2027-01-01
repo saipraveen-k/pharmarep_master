@@ -73,7 +73,7 @@ with col1:
         key="query_input"
     )
     
-    if st.button("🚀 Search", use_container_width=True, type="primary"):
+    if st.button("🚀 Search", width='stretch', type="primary"):
         if not query_text.strip():
             st.error("Please enter a query")
         else:
