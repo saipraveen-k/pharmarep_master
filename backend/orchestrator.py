@@ -35,10 +35,11 @@ class MasterOrchestrator:
         prompt = MASTER_PLANNER_PROMPT.format(query_text=query_text, max_results=max_results)
         try:
             resp = client.chat.completions.create(
-                model=os.getenv("OPENAI_MODEL_PLANNER", "gpt-4o-mini"),
+                model=os.getenv("OPENAI_MODEL_PLANNER", "gpt-6-luna"),
                 messages=[{"role": "user", "content": prompt}],
+                reasoning_effort="none",
                 temperature=0,
-                max_tokens=800,
+                max_completion_tokens=800,
             )
             text = resp.choices[0].message.content.strip()
             logger.info(f"Planner raw output: {text!r}")

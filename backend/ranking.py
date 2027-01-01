@@ -24,10 +24,11 @@ async def llm_rerank_candidates(candidates: List[Dict]) -> List[Dict]:
 
     try:
         resp = client.chat.completions.create(
-            model=os.getenv("OPENAI_MODEL_RANKING", "gpt-4o-mini"),
+            model=os.getenv("OPENAI_MODEL_RANKING", "gpt-6-luna"),
             messages=[{"role": "user", "content": prompt}],
+            reasoning_effort="none",
             temperature=0,
-            max_tokens=1500,
+            max_completion_tokens=1500,
         )
         ranking_text = resp.choices[0].message.content.strip()
         logger.info(f"Ranking LLM response: {ranking_text[:500]!r}")
